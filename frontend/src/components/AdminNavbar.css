@@ -1,0 +1,60 @@
+.admin-navbar {
+  background: #5c4033; /* Exact matching brown tone from your Customer navbar */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 50px;
+  position: fixed; /* Keeps it locked cleanly at the top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 2000;
+  box-sizing: border-box;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.admin-logo {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+  color: white;
+  letter-spacing: -0.5px;
+}
+
+.admin-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Slightly tightened to allow breathing room for the capsule padding */
+}
+
+.admin-nav-links a {
+  color: rgba(255, 255, 255, 0.75); /* Soft white for inactive links for premium contrast */
+  font-size: 16px; /* Optimized sizing */
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px; /* Gives a smooth pill shape */
+  transition: all 0.25s ease-in-out;
+}
+
+.admin-nav-links a:hover {
+  color: #d9c5a1;
+  background: rgba(217, 197, 161, 0.08); /* Soft glow hint on hover */
+}
+
+/* Updated Professional Active State Accent Pill */
+.admin-nav-links a.active-admin-link {
+  color: #ebdcb9;
+  font-weight: 600;
+  background: rgba(235, 220, 185, 0.15); /* Frosted glass dynamic container */
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(235, 220, 185, 0.2); /* Premium micro-border */
+}
+
+/* Standout styling helper for the Profile shortcut tab */
+.admin-profile-tab {
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+  padding-left: 15px;
+  margin-left: 5px;
+}

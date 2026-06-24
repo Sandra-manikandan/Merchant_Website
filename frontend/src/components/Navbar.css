@@ -1,0 +1,46 @@
+.navbar {
+  background: #5c4033;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 50px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  box-sizing: border-box;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: -0.5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 16px;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: all 0.25s ease-in-out;
+}
+
+.nav-links a:hover {
+  color: #d9c5a1;
+  background: rgba(217, 197, 161, 0.08);
+}
+
+/* Customer Active Link State Class (Apply this to your current customer active link tag) */
+.nav-links a.active-link {
+  color: #ebdcb9;
+  font-weight: 600;
+  background: rgba(235, 220, 185, 0.15);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(235, 220, 185, 0.2);
+}

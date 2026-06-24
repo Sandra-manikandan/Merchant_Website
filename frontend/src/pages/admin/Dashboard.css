@@ -1,0 +1,238 @@
+.admin-page-frame {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #20110b; /* Rich espresso background */
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #f7f4f0;
+  padding: 120px 60px 40px 60px; /* Top padding keeps titles clear of fixed top nav */
+  box-sizing: border-box;
+}
+
+/* Page Header */
+.admin-page-header h1 {
+  font-family: 'Italiana', serif;
+  color: #ebdcb9; /* Luxury gold accent */
+  font-size: 2.2rem;
+  margin: 0 0 8px 0;
+}
+
+.admin-page-header p {
+  color: rgba(235, 220, 185, 0.6);
+  font-size: 0.95rem;
+  margin: 0 0 30px 0;
+}
+
+/* Analytics Matrix Grid */
+.admin-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto 40px auto;
+}
+
+.admin-stat-card {
+  background: rgba(26, 20, 18, 0.4);
+  border: 1px solid rgba(235, 220, 185, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: rgba(235, 220, 185, 0.4);
+  letter-spacing: 0.5px;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ebdcb9;
+}
+
+.stat-trend {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.stat-trend.positive { color: #81c784; }
+.stat-trend.neon-blue { color: #4fc3f7; }
+.stat-trend.gold { color: #ebdcb9; }
+.text-red { color: #ff6b6b; }
+.text-muted { color: rgba(255, 255, 255, 0.6); }
+
+.warning-glow {
+  border-color: rgba(255, 107, 107, 0.2);
+  background: rgba(255, 107, 107, 0.02);
+}
+
+/* Activity Streams & Management Layout Split */
+.admin-dashboard-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-subpanel {
+  background: rgba(26, 20, 18, 0.4);
+  border: 1px solid rgba(235, 220, 185, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-subpanel h3 {
+  font-family: 'Italiana', serif;
+  color: #ebdcb9;
+  margin: 0 0 20px 0;
+  font-size: 1.4rem;
+}
+
+/* Form Styling */
+.ledger-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ledger-input, 
+.ledger-select, 
+.ledger-textarea {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(235, 220, 185, 0.1);
+  padding: 11px;
+  color: #fff;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.ledger-input:focus, 
+.ledger-select:focus, 
+.ledger-textarea:focus {
+  border-color: #ebdcb9;
+}
+
+.ledger-select option {
+  background-color: #20110b;
+  color: #fff;
+}
+
+.form-row-split {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row-split .ledger-input {
+  flex: 1;
+}
+
+.ledger-textarea {
+  min-height: 70px;
+  resize: none;
+}
+
+.ledger-submit-btn {
+  background: #ebdcb9;
+  color: #20110b;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+  margin-top: 6px;
+  transition: opacity 0.2s ease;
+}
+
+.ledger-submit-btn:hover {
+  opacity: 0.9;
+}
+
+/* Inventory Scroll Area & Item Cards */
+.inventory-scroll-container {
+  overflow-y: auto;
+  max-height: 350px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-right: 4px;
+}
+
+/* Scrollbar customizations */
+.inventory-scroll-container::-webkit-scrollbar {
+  width: 5px;
+}
+.inventory-scroll-container::-webkit-scrollbar-thumb {
+  background: rgba(235, 220, 185, 0.15);
+  border-radius: 4px;
+}
+
+.feed-item-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 14px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.feed-item-card:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.normal-stock-border {
+  border-left: 4px solid #ebdcb9;
+}
+
+.low-stock-border {
+  border-left: 4px solid #ff6b6b;
+}
+
+.feed-item-info h4 {
+  margin: 0 0 4px 0;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.feed-item-category {
+  font-size: 0.75rem;
+  color: rgba(235, 220, 185, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.feed-item-metrics {
+  text-align: right;
+}
+
+.feed-item-price {
+  color: #ebdcb9;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 2px;
+}
+
+.feed-item-stock {
+  font-size: 0.8rem;
+}
+
+.empty-feed-notice {
+  text-align: center;
+  color: rgba(235, 220, 185, 0.4);
+  margin-top: 60px;
+  font-size: 0.9rem;
+}

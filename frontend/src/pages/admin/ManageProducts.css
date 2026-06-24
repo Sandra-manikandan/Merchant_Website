@@ -1,0 +1,146 @@
+/* Container Layout with fixed Navbar Top Offsets & Background Fixes */
+.admin-page-frame {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #20110b; /* Rich espresso background */
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #f7f4f0;
+  padding: 120px 60px 40px 60px;
+  box-sizing: border-box;
+}
+
+/* Page Header */
+.admin-page-header h1 {
+  font-family: 'Italiana', serif;
+  color: #ebdcb9; /* Luxury gold accent */
+  font-size: 2.2rem;
+  margin: 0 0 8px 0;
+}
+
+.admin-page-header p {
+  color: rgba(235, 220, 185, 0.6);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* Data Table Panel Wrapper */
+.admin-table-container {
+  max-width: 1200px;
+  margin: 40px auto 0 auto;
+  background: rgba(26, 20, 18, 0.4);
+  border: 1px solid rgba(235, 220, 185, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Main Premium Table Element */
+.premium-admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.premium-admin-table th {
+  background: rgba(18, 13, 11, 0.8);
+  padding: 16px 20px;
+  color: #ebdcb9;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(235, 220, 185, 0.1);
+}
+
+.premium-admin-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid rgba(235, 220, 185, 0.04);
+  font-size: 0.92rem;
+  vertical-align: middle;
+}
+
+/* Fixes the gigantic image blowout */
+.table-product-flex {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.table-row-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid rgba(235, 220, 185, 0.15);
+  background-color: #120d0b;
+}
+
+/* Categories Tags */
+.admin-pill-tag {
+  display: inline-block;
+  background: rgba(235, 220, 185, 0.06);
+  border: 1px solid rgba(235, 220, 185, 0.15);
+  color: #ebdcb9;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Input Fields Box Modules */
+.admin-input-pill-box {
+  display: inline-flex;
+  align-items: center;
+  background: #120d0b;
+  border: 1px solid rgba(235, 220, 185, 0.2);
+  border-radius: 6px;
+  padding: 0 10px;
+  height: 36px;
+  gap: 4px;
+}
+
+.admin-input-pill-box span {
+  color: rgba(235, 220, 185, 0.6);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.admin-input-pill-box input {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  width: 60px;
+  text-align: center;
+  outline: none;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Hide standard HTML number arrows safely */
+.admin-input-pill-box input::-webkit-outer-spin-button,
+.admin-input-pill-box input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Alert Flags Layouts */
+.alert-flag {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.alert-flag.compliant {
+  background: rgba(129, 199, 132, 0.12);
+  color: #81c784;
+  border: 1px solid rgba(129, 199, 132, 0.2);
+}
+
+.alert-flag.danger {
+  background: rgba(255, 107, 107, 0.12);
+  color: #ff6b6b;
+  border: 1px solid rgba(255, 107, 107, 0.2);
+}

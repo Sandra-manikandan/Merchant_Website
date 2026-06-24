@@ -1,0 +1,103 @@
+/* Container Layout */
+.admin-page-frame {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #20110b; /* Rich espresso background */
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #f7f4f0;
+  padding: 120px 60px 40px 60px;
+  box-sizing: border-box;
+}
+
+/* Page Header */
+.admin-page-header h1 {
+  font-family: 'Italiana', serif;
+  color: #ebdcb9; /* Luxury gold accent */
+  font-size: 2.2rem;
+  margin: 0 0 8px 0;
+}
+
+.admin-page-header p {
+  color: rgba(235, 220, 185, 0.6);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* Data Table Panel Wrapper */
+.admin-table-container {
+  max-width: 1200px;
+  margin: 40px auto 0 auto;
+  background: rgba(26, 20, 18, 0.4);
+  border: 1px solid rgba(235, 220, 185, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Main Premium Table Element */
+.premium-admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.premium-admin-table th {
+  background: rgba(18, 13, 11, 0.8);
+  padding: 16px 20px;
+  color: #ebdcb9;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(235, 220, 185, 0.1);
+}
+
+.premium-admin-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid rgba(235, 220, 185, 0.04);
+  font-size: 0.92rem;
+}
+
+/* Row Styling helpers */
+.font-bold { font-weight: 700; }
+.font-semibold { font-weight: 600; color: #ffffff; }
+.text-gold { color: #ebdcb9; }
+.text-muted { color: rgba(235, 220, 185, 0.5); }
+
+/* Interactive Dropdown Styles */
+.table-status-dropdown {
+  background-color: #120d0b;
+  border: 1px solid rgba(235, 220, 185, 0.2);
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.table-status-dropdown:focus {
+  border-color: #ebdcb9;
+}
+
+/* Dynamic State Indicators */
+.table-status-dropdown.confirmed {
+  border-color: rgba(79, 195, 247, 0.4);
+  color: #4fc3f7;
+}
+
+.table-status-dropdown.processing {
+  border-color: rgba(255, 183, 77, 0.4);
+  color: #ffb74d;
+}
+
+.table-status-dropdown.delivered {
+  border-color: rgba(129, 199, 132, 0.4);
+  color: #81c784;
+}
+
+.table-status-dropdown option {
+  background-color: #120d0b;
+  color: #ffffff;
+}

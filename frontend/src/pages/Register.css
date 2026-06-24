@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Plus+Jakarta+Sans:wght=300;400;500;600;700&display=swap');
+
+/* --- Main Page Container Frame --- */
+.netflix-register-page {
+  min-height: calc(100vh - 60px);
+  width: 100%;
+  background-color: #20110b; /* Uniform cinematic dark espresso theme */
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #f7f4f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* --- Glassmorphic Portal Form Card --- */
+.register-portal-card {
+  background: rgba(26, 20, 18, 0.4);
+  border: 1px solid rgba(235, 220, 185, 0.08);
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+}
+
+.register-title {
+  font-family: 'Italiana', serif;
+  font-size: 2.5rem;
+  color: #ebdcb9;
+  text-align: center;
+  margin-bottom: 28px;
+  letter-spacing: 1px;
+}
+
+/* --- Form Stack Fields --- */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(235, 220, 185, 0.6);
+  font-weight: 600;
+}
+
+.register-input, 
+.register-select {
+  background: rgba(18, 13, 11, 0.6);
+  border: 1px solid rgba(235, 220, 185, 0.15);
+  border-radius: 8px;
+  padding: 13px 16px;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.25s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Styled select specific adjustment */
+.register-select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23ebdcb9' viewBox='0 0 24 24'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: calc(100% - 16px) center;
+  padding-right: 40px;
+}
+
+/* Dropdown native dropdown contextual choice list appearance styling fix */
+.register-select option {
+  background-color: #20110b;
+  color: #ffffff;
+}
+
+.register-input:focus,
+.register-select:focus {
+  border-color: #ebdcb9;
+  background: rgba(18, 13, 11, 0.9);
+  box-shadow: 0 0 0 3px rgba(235, 220, 185, 0.1);
+}
+
+.register-input::placeholder {
+  color: rgba(235, 220, 185, 0.25);
+}
+
+/* --- Submission Interactive Elements --- */
+.register-submit-btn {
+  width: 100%;
+  background-color: #ebdcb9;
+  color: #20110b;
+  border: 1px solid #ebdcb9;
+  padding: 14px 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.register-submit-btn:hover {
+  background: rgba(24, 18, 15, 0.4);
+  color: #ffffff;
+  border: 1px solid rgba(235, 220, 185, 0.6);
+  backdrop-filter: blur(4px);
+}

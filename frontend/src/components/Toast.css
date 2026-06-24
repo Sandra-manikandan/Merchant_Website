@@ -1,0 +1,66 @@
+.toast-notification-pill {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(26, 20, 18, 0.85); /* Dark espresso tint */
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 14px 24px;
+  border-radius: 30px; /* Rounded pill style */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  z-index: 9999;
+  animation: slideInAndFade 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  min-width: 250px;
+}
+
+.toast-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+.toast-message {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.92rem;
+  color: #f7f4f0;
+  font-weight: 500;
+}
+
+/* Success State Variation */
+.toast-notification-pill.success {
+  border: 1px solid rgba(129, 199, 132, 0.3);
+}
+.toast-notification-pill.success .toast-icon {
+  background: rgba(129, 199, 132, 0.2);
+  color: #81c784;
+}
+
+/* Error State Variation */
+.toast-notification-pill.error {
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+.toast-notification-pill.error .toast-icon {
+  background: rgba(255, 107, 107, 0.2);
+  color: #ff6b6b;
+}
+
+/* Entry Animation */
+@keyframes slideInAndFade {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

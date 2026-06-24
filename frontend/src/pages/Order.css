@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Plus+Jakarta+Sans:wght=300;400;500;600;700&display=swap');
+
+/* --- Main Layout Frame Wrapper --- */
+.netflix-orders-page {
+  min-height: calc(100vh - 60px);
+  width: 100%;
+  background-color: #20110b; /* Synced warm espresso background */
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #f7f4f0;
+  padding: 50px 80px;
+  box-sizing: border-box;
+}
+
+/* --- Container Track Layout --- */
+.orders-history-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Empty Orders State */
+.empty-orders-view {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.empty-orders-view h2 {
+  font-family: 'Italiana', serif;
+  font-size: 2.5rem;
+  color: #ebdcb9;
+  margin-bottom: 12px;
+}
+
+.empty-orders-view p {
+  color: #ccc6bd;
+}
+
+/* --- Premium Slate Order Card --- */
+.premium-order-card {
+  background: rgba(26, 20, 18, 0.4);
+  border: 1px solid rgba(235, 220, 185, 0.08);
+  border-radius: 14px;
+  padding: 24px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.premium-order-card:hover {
+  border-color: rgba(191, 163, 107, 0.3);
+  background: rgba(26, 20, 18, 0.6);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Header row inside the card */
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(235, 220, 185, 0.1);
+  padding-bottom: 14px;
+}
+
+.order-id-block h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ebdcb9;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.order-timestamp {
+  font-size: 0.85rem;
+  color: rgba(235, 220, 185, 0.5);
+}
+
+/* Status Pill Designs */
+.order-status-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.order-status-badge.confirmed {
+  background: rgba(191, 163, 107, 0.15);
+  color: #ebdcb9;
+  border: 1px solid rgba(191, 163, 107, 0.3);
+}
+
+/* Card Body Items Content styling */
+.order-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.order-items-headline {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(235, 220, 185, 0.4);
+}
+
+/* Pill format item list string */
+.order-items-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.order-item-tag {
+  background: rgba(18, 13, 11, 0.5);
+  border: 1px solid rgba(235, 220, 185, 0.1);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #f7f4f0;
+}
+
+/* Footer summary segment row inside card */
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(18, 13, 11, 0.3);
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-top: 6px;
+}
+
+.order-total-label {
+  font-size: 0.9rem;
+  color: #ccc6bd;
+}
+
+.order-total-price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #bfa36b;
+}
+
+/* --- Mobile Breakpoints --- */
+@media (max-width: 768px) {
+  .netflix-orders-page {
+    padding: 30px 20px;
+  }
+  .order-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .order-status-badge {
+    align-self: flex-start;
+  }
+}
